@@ -1,11 +1,13 @@
 # Claude profiles for macOS
 
-Run two Claude desktop accounts side by side, Personal and Work, each with its own sign-in, chats and Claude Code settings.
+**Two Claude accounts open at the same time on one Mac, with no signing in and out.**
+
+The setup makes two apps, Claude Personal and Claude Work. Each keeps its own sign-in, chats and Claude Code settings.
 
 ## Set up a new Mac
 
 1. Install the Claude desktop app from https://claude.ai/download into Applications.
-2. Get this repo (it is private, so sign in to GitHub on the new Mac first) and run the setup:
+2. Get this repo and run the setup:
 
 ```bash
 git clone https://github.com/SyedMuhammedAbbas/claude-profiles.git ~/claude-profiles
@@ -57,16 +59,15 @@ Accounts, tokens, chats, memory, settings, rules and skills are not in this repo
 bash test/run.sh
 ```
 
-## My toolkit
+## Goes well with
 
-The other repos that go with this one, in the order to set them up on a new Mac.
+| Repo | What it is for |
+|---|---|
+| [abbas-skills](https://github.com/SyedMuhammedAbbas/abbas-skills) | Claude Code skills, subagents and working rules |
+| [claude-agent-factory](https://github.com/SyedMuhammedAbbas/claude-agent-factory) | Agents, an approval gate and a local dashboard. Built for Windows |
 
-| Order | Repo | What it is for |
-|---|---|---|
-| 1 | **claude-profiles** (this one) | Personal and Work Claude side by side |
-| 2 | [abbas-skills](https://github.com/SyedMuhammedAbbas/abbas-skills) | My skills, subagents and working rules |
-| 3 | [scale-ready](https://github.com/SyedMuhammedAbbas/scale-ready) | A skill that plans an app so it holds up when users arrive |
-| 4 | [motion-studio](https://github.com/SyedMuhammedAbbas/motion-studio) | Makes motion graphics videos from code |
-| 5 | [youtube-studio](https://github.com/SyedMuhammedAbbas/youtube-studio) | Scripts, scenes and thumbnails for the Flowhand channel. Needs motion-studio |
-| Optional | [claude-agent-factory](https://github.com/SyedMuhammedAbbas/claude-agent-factory) | Agents, an approval gate and a dashboard. Built for Windows |
-| Work | [emergen-agent-stack](https://github.com/SyedMuhammedAbbas/emergen-agent-stack) | The same idea for the company team. Windows |
+## Good to know
+
+This is an unofficial project, not made or supported by Anthropic. It starts the normal Claude app with a separate data folder, so an app update could change how it behaves.
+
+MIT licence, see [LICENSE](LICENSE).
