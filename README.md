@@ -56,3 +56,17 @@ Accounts, tokens, chats, memory, settings, rules and skills are not in this repo
 ```bash
 bash test/run.sh
 ```
+
+## My toolkit
+
+The other repos that go with this one, in the order to set them up on a new Mac.
+
+| Order | Repo | What it is for |
+|---|---|---|
+| 1 | **claude-profiles** (this one) | Personal and Work Claude side by side |
+| 2 | [abbas-skills](https://github.com/SyedMuhammedAbbas/abbas-skills) | My skills, subagents and working rules |
+| 3 | [scale-ready](https://github.com/SyedMuhammedAbbas/scale-ready) | A skill that plans an app so it holds up when users arrive |
+| 4 | [motion-studio](https://github.com/SyedMuhammedAbbas/motion-studio) | Makes motion graphics videos from code |
+| 5 | [youtube-studio](https://github.com/SyedMuhammedAbbas/youtube-studio) | Scripts, scenes and thumbnails for the Flowhand channel. Needs motion-studio |
+| Optional | [claude-agent-factory](https://github.com/SyedMuhammedAbbas/claude-agent-factory) | Agents, an approval gate and a dashboard. Built for Windows |
+| Work | [emergen-agent-stack](https://github.com/SyedMuhammedAbbas/emergen-agent-stack) | The same idea for the company team. Windows |
